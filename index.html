@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>JrUchsas.folio</title>
+<meta name="description" content="Mohammad Jamiur Rahman Uchsas — computer science student at BRAC University building full-stack products, Android apps and small AI experiments." />
+<meta name="theme-color" content="#07080a" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307080a'/%3E%3Cpath d='M16 20v16a16 16 0 0 0 32 0V20' fill='none' stroke='%23ff8a4c' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="image" href="avatar.jpg" />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="JrUchsas.folio, back to top">
+    <span class="brand__mark">U</span>
+    <span class="brand__text">JrUchsas<em>.folio</em></span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#work" data-nav>Work</a>
+    <a href="#about" data-nav>About</a>
+    <a href="#toolkit" data-nav>Toolkit</a>
+    <a href="#contact" data-nav>Contact</a>
+  </nav>
+  <a class="nav__cta" href="https://www.linkedin.com/in/jruchsas/" target="_blank" rel="noreferrer noopener">
+    LinkedIn <span aria-hidden="true">↗</span>
+  </a>
+</header>
+
+<main>
+  <!-- ───────────────────────── HERO ───────────────────────── -->
+  <section class="hero" id="top">
+    <div class="hero__aurora" aria-hidden="true">
+      <span class="blob blob--a"></span>
+      <span class="blob blob--b"></span>
+      <span class="blob blob--c"></span>
+    </div>
+    <div class="hero__grid" aria-hidden="true"></div>
+
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow" data-reveal>
+          <span class="pulse" aria-hidden="true"></span>
+          Dhaka, Bangladesh
+          <span class="eyebrow__sep" aria-hidden="true">/</span>
+          Open to opportunities
+        </p>
+
+        <h1 class="hero__title" data-reveal>
+          <span>Thoughtful software,</span>
+          <span>built <em>end to end</em>.</span>
+        </h1>
+
+        <p class="hero__lede" data-reveal>
+          I'm <strong>Mohammad Jamiur Rahman Uchsas</strong> — a computer science
+          student at BRAC University who designs and ships full-stack products,
+          Android apps, and small AI experiments.
+        </p>
+
+        <div class="hero__actions" data-reveal>
+          <a class="btn btn--primary" href="#work">
+            <span>View selected work</span>
+            <span class="btn__icon" aria-hidden="true">↓</span>
+          </a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/jruchsas/" target="_blank" rel="noreferrer noopener">
+            LinkedIn <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <dl class="hero__stats" data-reveal>
+          <div>
+            <dt>Repositories</dt>
+            <dd>16</dd>
+          </div>
+          <div>
+            <dt>Featured builds</dt>
+            <dd>06</dd>
+          </div>
+          <div>
+            <dt>Core stacks</dt>
+            <dd>4</dd>
+          </div>
+        </dl>
+      </div>
+
+      <aside class="portrait" data-reveal>
+        <div class="portrait__glow" aria-hidden="true"></div>
+        <figure class="portrait__frame">
+          <img src="avatar.jpg" alt="Mohammad Jamiur Rahman Uchsas" width="460" height="460" decoding="async" fetchpriority="high" />
+          <figcaption class="portrait__caption">
+            <span>JrUchsas</span>
+          </figcaption>
+        </figure>
+      </aside>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Laravel</span><i>✳</i><span>Kotlin</span><i>✳</i><span>Android</span><i>✳</i>
+        <span>React</span><i>✳</i><span>Vue</span><i>✳</i><span>TypeScript</span><i>✳</i>
+        <span>PHP</span><i>✳</i><span>Python</span><i>✳</i><span>Prisma</span><i>✳</i>
+        <span>OpenAI</span><i>✳</i><span>Tailwind</span><i>✳</i><span>C#</span><i>✳</i>
+        <span>Laravel</span><i>✳</i><span>Kotlin</span><i>✳</i><span>Android</span><i>✳</i>
+        <span>React</span><i>✳</i><span>Vue</span><i>✳</i><span>TypeScript</span><i>✳</i>
+        <span>PHP</span><i>✳</i><span>Python</span><i>✳</i><span>Prisma</span><i>✳</i>
+        <span>OpenAI</span><i>✳</i><span>Tailwind</span><i>✳</i><span>C#</span><i>✳</i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── WORK ───────────────────────── -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <span class="section__index">01 — Work</span>
+        <h2>Selected <em>builds</em></h2>
+        <p class="section__note">
+          Products built for coursework, labs, and the sheer curiosity of making
+          something work properly — from hospital platforms to Dhaka fare routing and fitness trackers.
+        </p>
+      </header>
+
+      <div class="featured">
+        <article class="project project--featured" data-reveal data-tilt>
+          <a class="project__link" href="https://github.com/JrUchsas/CSE470_Project_GetParked" target="_blank" rel="noreferrer noopener">
+            <div class="project__art" style="--a:#ff8a4c;--b:#ff3f6e;--c:#43120f">
+              <span class="project__ghost" aria-hidden="true">GP</span>
+              <span class="project__label">CSE 470 · Software Engineering</span>
+              <div class="project__mock" aria-hidden="true">
+                <span class="project__mock-row"><b></b><b></b><b class="is-busy"></b><b></b></span>
+                <span class="project__mock-row"><b class="is-busy"></b><b></b><b></b><b></b></span>
+                <span class="project__mock-row"><b></b><b></b><b></b><b class="is-busy"></b></span>
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="project__title-row">
+                <h3>GetParked</h3>
+                <span class="project__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>
+                A smart parking platform: browse availability by location and time,
+                reserve a slot, register vehicles, and log entry/exit with automatic
+                duration and fee calculation. Includes an admin panel with live slot
+                states, downloadable invoices, and a mock payment flow.
+              </p>
+              <ul class="chips">
+                <li>JavaScript</li><li>Node.js</li><li>Prisma</li><li>Full-stack</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+
+        <article class="project project--featured" data-reveal data-tilt>
+          <a class="project__link" href="https://smart-healthcare-2f27.onrender.com/" target="_blank" rel="noreferrer noopener">
+            <div class="project__art project__art--shot" style="--a:#8f7dff;--b:#3ec6c9;--c:#101a33">
+              <div class="project__frame">
+                <img class="project__shot" src="assets/projects/smart-healthcare.webp" alt="Smart Healthcare web application interface" width="1010" height="640" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="project__kicker">
+                <span>Laravel 12 · 83 Pest tests</span>
+                <span class="project__live"><span class="pulse" aria-hidden="true"></span>Live</span>
+              </div>
+              <div class="project__title-row">
+                <h3>Smart Healthcare</h3>
+                <span class="project__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>
+                A multi-role hospital platform with department hierarchies, practice
+                shift scheduling, atomic appointment booking, prescriptions with PDF
+                generation, and billing in BDT. Built to enterprise conventions and
+                covered by a passing Pest suite.
+              </p>
+              <ul class="chips">
+                <li>Laravel 12</li><li>PHP 8.2</li><li>Bootstrap 5</li><li>Pest</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <div class="project-grid">
+        <article class="project project--compact" data-reveal data-tilt>
+          <a class="project__link" href="https://movietinder.onrender.com/" target="_blank" rel="noreferrer noopener">
+            <div class="project__art project__art--shot" style="--a:#ffd166;--b:#ef476f;--c:#2a1220">
+              <div class="project__frame">
+                <img class="project__shot" src="assets/projects/movietinder.webp" alt="MovieTinder web application interface" width="1024" height="640" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="project__kicker">
+                <span>TMDB · Swipe UX</span>
+                <span class="project__live"><span class="pulse" aria-hidden="true"></span>Live</span>
+              </div>
+              <div class="project__title-row">
+                <h3>MovieTinder</h3>
+                <span class="project__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>
+                Swipe-to-match movie discovery with drag physics, a managed watchlist,
+                watch dates, star ratings, reviews, trailers, and a recommendation
+                feed fed by your likes.
+              </p>
+              <ul class="chips">
+                <li>Laravel 12</li><li>Vue 3</li><li>Inertia</li><li>TypeScript</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+
+        <article class="project project--compact" data-reveal data-tilt>
+          <a class="project__link" href="https://bharakoto.onrender.com/" target="_blank" rel="noreferrer noopener">
+            <div class="project__art project__art--shot" style="--a:#7df2c3;--b:#4d8bff;--c:#0b1d2b">
+              <div class="project__frame">
+                <img class="project__shot" src="assets/projects/bharakoto.webp" alt="BharaKoto Dhaka CNG and rickshaw fare estimator interface" width="1024" height="640" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="project__kicker">
+                <span>PHP · Leaflet · Dhaka Routing</span>
+                <span class="project__live"><span class="pulse" aria-hidden="true"></span>Live</span>
+              </div>
+              <div class="project__title-row">
+                <h3>BharaKoto</h3>
+                <span class="project__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>
+                A Dhaka CNG, rickshaw, and auto fare &amp; route estimator with a
+                bilingual UI, peak-hour and rain modifiers, and an interactive Leaflet
+                map featuring DMP restricted-road avoidance.
+              </p>
+              <ul class="chips">
+                <li>PHP</li><li>Leaflet</li><li>OpenStreetMap</li><li>Full-stack</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+
+        <article class="project project--compact" data-reveal data-tilt>
+          <a class="project__link" href="https://gamedealfinder-ij96.onrender.com/" target="_blank" rel="noreferrer noopener">
+            <div class="project__art project__art--shot" style="--a:#a78bfa;--b:#ff9f68;--c:#1c1230">
+              <div class="project__frame">
+                <img class="project__shot" src="assets/projects/gamedealfinder.webp" alt="GameDealFinder web application interface" width="1010" height="640" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="project__kicker">
+                <span>4 APIs · Price history</span>
+                <span class="project__live"><span class="pulse" aria-hidden="true"></span>Live</span>
+              </div>
+              <div class="project__title-row">
+                <h3>GameDealFinder</h3>
+                <span class="project__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>
+                A deal-hunting hub for gamers: storefront price comparisons, historic
+                price charts, giveaways, hardware requirements, and a wishlist — all
+                wired to four live third-party APIs.
+              </p>
+              <ul class="chips">
+                <li>Laravel 12</li><li>React 18</li><li>Recharts</li><li>Inertia</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+
+        <article class="project project--compact" data-reveal data-tilt>
+          <a class="project__link" href="https://fitness-tracker-6nm7.onrender.com/" target="_blank" rel="noreferrer noopener">
+            <div class="project__art project__art--shot" style="--a:#5eead4;--b:#38bdf8;--c:#0a2130">
+              <div class="project__frame">
+                <img class="project__shot" src="assets/projects/fitness-tracker.webp" alt="Fitness Tracker indoor training and biometrics dashboard" width="1010" height="640" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <div class="project__body">
+              <div class="project__kicker">
+                <span>Laravel · Blade · Biometrics</span>
+                <span class="project__live"><span class="pulse" aria-hidden="true"></span>Live</span>
+              </div>
+              <div class="project__title-row">
+                <h3>Fitness Tracker</h3>
+                <span class="project__arrow" aria-hidden="true">↗</span>
+              </div>
+              <p>
+                An indoor training and biometrics tracker for logging cycling,
+                treadmill, strength, jump rope, and yoga sessions alongside body
+                weight, BMR/TDEE metrics, streaks, and weekly targets.
+              </p>
+              <ul class="chips">
+                <li>Laravel</li><li>Blade</li><li>PHP</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+      </div>
+
+      <div class="archive" data-reveal>
+        <div class="archive__head">
+          <h3>Archive<span class="archive__count">07</span></h3>
+          <a class="link-arrow" href="https://github.com/JrUchsas?tab=repositories" target="_blank" rel="noreferrer noopener">
+            All repositories <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <ul class="archive__list">
+          <li><a href="https://github.com/JrUchsas/Second-Brain" target="_blank" rel="noreferrer noopener"><span class="archive__name">SecondBrain.ai</span><span class="archive__desc">AI knowledge engine with queued summarization and linked notes</span><span class="archive__tag">Laravel</span></a></li>
+          <li><a href="https://github.com/JrUchsas/CSE489_Project_GeoMarker" target="_blank" rel="noreferrer noopener"><span class="archive__name">GeoMarker</span><span class="archive__desc">Offline-capable Android map markers backed by Room and REST</span><span class="archive__tag">Kotlin</span></a></li>
+          <li><a href="https://github.com/JrUchsas/CSE489_Project_VangtiChai" target="_blank" rel="noreferrer noopener"><span class="archive__name">VangtiChai</span><span class="archive__desc">Kotlin change calculator with rotation-safe state</span><span class="archive__tag">Android</span></a></li>
+          <li><a href="https://github.com/JrUchsas/CSE489_Project_MedHelper" target="_blank" rel="noreferrer noopener"><span class="archive__name">MedHelper</span><span class="archive__desc">Android lab project for medicine tracking</span><span class="archive__tag">Kotlin</span></a></li>
+          <li><a href="https://github.com/JrUchsas/CSE489_Project_Navigation-Drawer" target="_blank" rel="noreferrer noopener"><span class="archive__name">Navigation Drawer</span><span class="archive__desc">Fragments and drawer navigation patterns</span><span class="archive__tag">Kotlin</span></a></li>
+          <li><a href="https://github.com/JrUchsas/CSE422_Project" target="_blank" rel="noreferrer noopener"><span class="archive__name">CSE422 Project</span><span class="archive__desc">Artificial intelligence experiments in notebooks</span><span class="archive__tag">Jupyter</span></a></li>
+          <li><a href="https://github.com/JrUchsas/hrm-api" target="_blank" rel="noreferrer noopener"><span class="archive__name">HRM API</span><span class="archive__desc">Human resource management API</span><span class="archive__tag">C#</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── ABOUT ───────────────────────── -->
+  <section class="section section--about" id="about">
+    <div class="wrap about">
+      <header class="section__head section__head--compact" data-reveal>
+        <span class="section__index">02 — About</span>
+        <h2>A builder by <em>habit</em></h2>
+      </header>
+
+      <div class="about__grid">
+        <div class="about__text" data-reveal>
+          <p class="about__lead">
+            I like the part of software that other people stop before — the edge
+            cases, the empty states, the logic that holds everything together.
+          </p>
+          <p>
+            I'm a computer science undergraduate at <strong>BRAC University</strong>
+            in Dhaka. My work moves between Laravel APIs, Vue and React interfaces,
+            and native Android apps in Kotlin. Course projects became real products:
+            a hospital platform with test coverage, a parking system with billing
+            logic, and a knowledge engine that runs AI processing in the background.
+          </p>
+          <p>
+            I care about systems that are easy to reason about — clean data models,
+            clear roles, predictable flows — and interfaces that don't make people
+            think twice. Lately that means shipping full-stack features end to end
+            and writing the tests that keep them honest.
+          </p>
+          <div class="about__links">
+            <a class="link-arrow" href="https://github.com/JrUchsas" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="link-arrow" href="https://www.linkedin.com/in/jruchsas/" target="_blank" rel="noreferrer noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="link-arrow" href="mailto:juchsas@gmail.com">Email <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="facts" data-reveal>
+          <div class="facts__row">
+            <span class="facts__key">Education</span>
+            <span class="facts__val">BRAC University<br /><small>B.Sc. in Computer Science</small></span>
+          </div>
+          <div class="facts__row">
+            <span class="facts__key">Based in</span>
+            <span class="facts__val">Dhaka, Bangladesh</span>
+          </div>
+          <div class="facts__row">
+            <span class="facts__key">Focus</span>
+            <span class="facts__val">Full-stack web · Android · Applied AI</span>
+          </div>
+          <div class="facts__row">
+            <span class="facts__key">Coursework</span>
+            <span class="facts__val">Software Engineering · System Analysis &amp; Design · Artificial Intelligence</span>
+          </div>
+          <div class="facts__row">
+            <span class="facts__key">On GitHub</span>
+            <span class="facts__val">16 public repositories, since 2023</span>
+          </div>
+          <div class="facts__row">
+            <span class="facts__key">Email</span>
+            <span class="facts__val"><a class="facts__link" href="mailto:juchsas@gmail.com">juchsas@gmail.com</a></span>
+          </div>
+          <div class="facts__row facts__row--status">
+            <span class="facts__key">Status</span>
+            <span class="facts__val"><span class="pulse" aria-hidden="true"></span> Open to opportunities</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── TOOLKIT ───────────────────────── -->
+  <section class="section" id="toolkit">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <span class="section__index">03 — Toolkit</span>
+        <h2>Things I <em>build with</em></h2>
+        <p class="section__note">
+          The tools I reach for most, chosen by what fits the product rather than
+          what's fashionable.
+        </p>
+      </header>
+
+      <div class="stack-grid">
+        <article class="stack" data-reveal>
+          <span class="stack__num">01</span>
+          <h3>Web &amp; backend</h3>
+          <ul>
+            <li>Laravel 12</li><li>PHP 8.2</li><li>Node.js</li><li>Prisma</li>
+            <li>REST APIs</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li>
+          </ul>
+        </article>
+        <article class="stack" data-reveal>
+          <span class="stack__num">02</span>
+          <h3>Frontend</h3>
+          <ul>
+            <li>Vue 3</li><li>React 18</li><li>TypeScript</li><li>Inertia.js</li>
+            <li>Tailwind CSS</li><li>Bootstrap</li><li>Alpine.js</li><li>Vite</li>
+          </ul>
+        </article>
+        <article class="stack" data-reveal>
+          <span class="stack__num">03</span>
+          <h3>Mobile</h3>
+          <ul>
+            <li>Kotlin</li><li>Android SDK</li><li>Jetpack</li>
+            <li>Room</li><li>ViewBinding</li><li>Material 3</li>
+          </ul>
+        </article>
+        <article class="stack" data-reveal>
+          <span class="stack__num">04</span>
+          <h3>Data &amp; AI</h3>
+          <ul>
+            <li>Python</li><li>Jupyter</li><li>OpenAI API</li>
+            <li>C#</li><li>Pest PHP</li><li>Git &amp; GitHub</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── CONTACT ───────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="contact__glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="section__index" data-reveal>04 — Contact</p>
+      <h2 class="contact__title" data-reveal>
+        Let's make<br /><em>something good</em>.
+      </h2>
+      <p class="contact__lede" data-reveal>
+        I'm open to internships, junior roles, and good collaborations.
+        Reach me by email or LinkedIn — or wander through the code on GitHub.
+      </p>
+      <div class="contact__actions" data-reveal>
+        <a class="btn btn--primary" href="mailto:juchsas@gmail.com">
+          <span>juchsas@gmail.com</span>
+          <span class="btn__icon" aria-hidden="true">↗</span>
+        </a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/jruchsas/" target="_blank" rel="noreferrer noopener">
+          LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+        <a class="btn btn--ghost" href="https://github.com/JrUchsas" target="_blank" rel="noreferrer noopener">
+          github.com/JrUchsas <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="contact__meta" data-reveal>
+        <span>Dhaka, Bangladesh</span>
+        <span class="contact__dot" aria-hidden="true"></span>
+        <span>Available worldwide, remotely</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p class="footer__name">Mohammad Jamiur Rahman <em>Uchsas</em></p>
+    <p class="footer__note">Designed &amp; built with care. <span id="year">2026</span></p>
+    <a class="footer__top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
